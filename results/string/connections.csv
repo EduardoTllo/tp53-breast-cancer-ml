@@ -1,0 +1,5 @@
+list,genes,measured genes in STRING,not in STRING,edges,expected,p,edges_with_TP53,expected_with_TP53,p_with_TP53
+cptac_gdc_2025_mutated,19,17522,,0,0,1.0,0,0,1.0
+cptac_gdc_2025_wild_type,81,17522,"ATOSA, TTC6",5,3,0.1713,7,6,0.3444
+smc_2018_mutated,33,15914,,35,3,0.0,40,6,0.0
+smc_2018_wild_type,67,15914,,12,3,0.00028,17,7,0.00044

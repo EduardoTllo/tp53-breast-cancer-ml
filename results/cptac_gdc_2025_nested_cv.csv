@@ -1,0 +1,16 @@
+model,parameters,roc_auc
+RBF SVM,"C=10, gamma=scale",0.9393939393939393
+RBF SVM,"C=10, gamma=0.001",0.7285714285714285
+Gaussian naive Bayes,var_smoothing=1e-09,0.8714285714285714
+Logistic regression,C=10,0.7571428571428571
+Gaussian naive Bayes,var_smoothing=0.1,0.9
+Gaussian naive Bayes,var_smoothing=0.01,0.8181818181818181
+XGBoost,"n_estimators=100, max_depth=2, learning_rate=0.03, subsample=0.8, colsample_bytree=0.8",0.6857142857142857
+RBF SVM,"C=10, gamma=0.001",0.7857142857142857
+Gaussian naive Bayes,var_smoothing=1,0.9
+Logistic regression,C=0.001,0.8166666666666667
+RBF SVM,"C=10, gamma=0.001",0.9090909090909091
+Linear SVM,C=0.01,0.8857142857142857
+Gaussian naive Bayes,var_smoothing=0.1,0.8285714285714285
+RBF SVM,"C=10, gamma=scale",0.8428571428571429
+Gaussian naive Bayes,var_smoothing=1,0.9833333333333334

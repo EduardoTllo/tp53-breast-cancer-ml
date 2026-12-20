@@ -1,0 +1,589 @@
+<svg class='notselectable nwlinkhovertoggle' height='663' id='svg_network_image' width='975' style='vertical-align:top;' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink'>
+<style type='text/css'><![CDATA[
+.nwbubblecoloredcircle { opacity: 0.4; }
+.nwbubbletransparentdcircle { opacity: 0.1; }
+.nwnodecontainer:hover { cursor: pointer; }
+.nwnodecontainer:hover .nwbubblecoloredcircle { opacity: 0.2; }
+.nwnodecontainerselected .nwbubblecoloredcircle { fill: rgb(255,0,0) !important; }
+.nwnodecontainerwhiteout .nwbubblecoloredcircle { fill: rgb(255,255,255) !important; }
+.nwarrowsign { pointer-events: none; }
+text { font-family: Arial; font-size: 12px; }
+.nwlinkhovertoggle .nwlinkwrapper:hover { cursor: pointer; }
+]]></style>
+<g id='edges'>
+<g class='nwlinkwrapper' id='edge.6212077.6215601'>
+<line class='nw_edge' id='line.6212077.6215601.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='656' x2='599'  y1='421' y2='322' />
+<line class='nw_edge' id='line.6212077.6215601.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='655.2000663146888' x2='598.2000663146888' y1='422.2484466673004' y2='323.2484466673004' /><line class='nw_edge' id='line.6212077.6215601.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='657.7999336853112' x2='600.7999336853112' y1='420.7515533326996' y2='321.7515533326996' /></g>
+<g class='nwlinkwrapper' id='edge.6212077.6215268'>
+<line class='nw_edge' id='line.6212077.6215268.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='656' x2='540'  y1='421' y2='421' />
+<line class='nw_edge' id='line.6212077.6215268.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='656.5' x2='540.5' y1='424.5' y2='424.5' /><line class='nw_edge' id='line.6212077.6215268.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='656.5' x2='540.5' y1='421.5' y2='421.5' /><line class='nw_edge' id='line.6212077.6215268.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='656.5' x2='540.5' y1='418.5' y2='418.5' /></g>
+<g class='nwlinkwrapper' id='edge.6214292.6216383'>
+<line class='nw_edge' id='line.6214292.6216383.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='516' x2='395'  y1='362' y2='441' />
+<line class='nw_edge' id='line.6214292.6216383.1'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='517.3200348407968' x2='396.32003484079684' y1='363.7560027308407' y2='442.7560027308407' /><line class='nw_edge' id='line.6214292.6216383.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='515.6799651592032' x2='394.67996515920316' y1='361.2439972691593' y2='440.2439972691593' /></g>
+<g class='nwlinkwrapper' id='edge.6214292.6223092'>
+<line class='nw_edge' id='line.6214292.6223092.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='516' x2='531'  y1='362' y2='256' />
+<line class='nw_edge' id='line.6214292.6223092.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='513.5295936562552' x2='528.5295936562552' y1='362.07965947965874' y2='256.07965947965874' /><line class='nw_edge' id='line.6214292.6223092.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='516.5' x2='531.5' y1='362.5' y2='256.5' /><line class='nw_edge' id='line.6214292.6223092.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='519.4704063437448' x2='534.4704063437448' y1='362.92034052034126' y2='256.92034052034126' /></g>
+<g class='nwlinkwrapper' id='edge.6214292.6219325'>
+<line class='nw_edge' id='line.6214292.6219325.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='516' x2='433'  y1='362' y2='372' />
+<line class='nw_edge' id='line.6214292.6219325.1'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='516.6794253238677' x2='433.67942532386775' y1='363.9892301881022' y2='373.9892301881022' /><line class='nw_edge' id='line.6214292.6219325.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='516.3205746761323' x2='433.32057467613225' y1='361.0107698118978' y2='371.0107698118978' /></g>
+<g class='nwlinkwrapper' id='edge.6214292.6217921'>
+<line class='nw_edge' id='line.6214292.6217921.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='7' x1='516' x2='447'  y1='362' y2='243' />
+<line class='nw_edge' id='line.6214292.6217921.1'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='516.5' x2='447.5' y1='362.5' y2='243.5' /></g>
+<g class='nwlinkwrapper' id='edge.6214292.6226114'>
+<line class='nw_edge' id='line.6214292.6226114.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='516' x2='373'  y1='362' y2='309' />
+<line class='nw_edge' id='line.6214292.6226114.1'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='515.9787081374598' x2='372.9787081374598' y1='363.9065044593066' y2='310.9065044593066' /><line class='nw_edge' id='line.6214292.6226114.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='517.0212918625402' x2='374.0212918625402' y1='361.0934955406934' y2='308.0934955406934' /></g>
+<g class='nwlinkwrapper' id='edge.6215268.6215601'>
+<line class='nw_edge' id='line.6215268.6215601.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='540' x2='599'  y1='421' y2='322' />
+<line class='nw_edge' id='line.6215268.6215601.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='537.9229389241646' x2='596.9229389241646' y1='419.9641757224819' y2='320.9641757224819' /><line class='nw_edge' id='line.6215268.6215601.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='540.5' x2='599.5' y1='421.5' y2='322.5' /><line class='nw_edge' id='line.6215268.6215601.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='543.0770610758354' x2='602.0770610758354' y1='423.0358242775181' y2='324.0358242775181' /></g>
+<g class='nwlinkwrapper' id='edge.6216383.6219325'>
+<line class='nw_edge' id='line.6216383.6219325.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='395' x2='433'  y1='441' y2='372' />
+<line class='nw_edge' id='line.6216383.6219325.1'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='392.8721567717552' x2='430.8721567717552' y1='440.052781990242' y2='371.052781990242' /><line class='nw_edge' id='line.6216383.6219325.2'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='395.5' x2='433.5' y1='441.5' y2='372.5' /><line class='nw_edge' id='line.6216383.6219325.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='398.1278432282448' x2='436.1278432282448' y1='442.947218009758' y2='373.947218009758' /></g>
+<g class='nwlinkwrapper' id='edge.6216383.6226114'>
+<line class='nw_edge' id='line.6216383.6226114.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='395' x2='373'  y1='441' y2='309' />
+<line class='nw_edge' id='line.6216383.6226114.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='392.54081822850355' x2='370.54081822850355' y1='441.99319696191606' y2='309.99319696191606' /><line class='nw_edge' id='line.6216383.6226114.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='395.5' x2='373.5' y1='441.5' y2='309.5' /><line class='nw_edge' id='line.6216383.6226114.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='398.45918177149645' x2='376.45918177149645' y1='441.00680303808394' y2='309.00680303808394' /></g>
+<g class='nwlinkwrapper' id='edge.6217921.6223092'>
+<line class='nw_edge' id='line.6217921.6223092.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='447' x2='531'  y1='243' y2='256' />
+<line class='nw_edge' id='line.6217921.6223092.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='448.18823529411765' x2='532.1882352941177' y1='239.0529411764706' y2='252.0529411764706' /><line class='nw_edge' id='line.6217921.6223092.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='447.7294117647059' x2='531.7294117647059' y1='242.01764705882354' y2='255.01764705882354' /><line class='nw_edge' id='line.6217921.6223092.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='447.2705882352941' x2='531.2705882352941' y1='244.98235294117646' y2='257.9823529411765' /><line class='nw_edge' id='line.6217921.6223092.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='446.81176470588235' x2='530.8117647058823' y1='247.9470588235294' y2='260.9470588235294' /></g>
+<g class='nwlinkwrapper' id='edge.6217921.6223443'>
+<line class='nw_edge' id='line.6217921.6223443.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='447' x2='332'  y1='243' y2='202' />
+<line class='nw_edge' id='line.6217921.6223443.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='446.9962737800592' x2='331.9962737800592' y1='244.9128906169071' y2='203.9128906169071' /><line class='nw_edge' id='line.6217921.6223443.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='448.0037262199408' x2='333.0037262199408' y1='242.0871093830929' y2='201.0871093830929' /></g>
+<g class='nwlinkwrapper' id='edge.6217921.6219325'>
+<line class='nw_edge' id='line.6217921.6219325.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='447' x2='433'  y1='243' y2='372' />
+<line class='nw_edge' id='line.6217921.6219325.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='451.97373101215214' x2='437.97373101215214' y1='243.9855211951173' y2='372.9855211951173' /><line class='nw_edge' id='line.6217921.6219325.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='448.9912436707174' x2='434.9912436707174' y1='243.66184039837242' y2='372.6618403983724' /><line class='nw_edge' id='line.6217921.6219325.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='446.0087563292826' x2='432.0087563292826' y1='243.33815960162758' y2='372.3381596016276' /><line class='nw_edge' id='line.6217921.6219325.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='443.02626898784786' x2='429.02626898784786' y1='243.0144788048827' y2='372.0144788048827' /></g>
+<g class='nwlinkwrapper' id='edge.6217921.6226114'>
+<line class='nw_edge' id='line.6217921.6226114.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='19' x1='447' x2='373'  y1='243' y2='309' />
+<line class='nw_edge' id='line.6217921.6226114.1'  stroke='rgb(140,140,255)'  stroke-opacity='0.8' stroke-width='1.5' x1='451.4936890817504' x2='377.4936890817504' y1='247.97777260681107' y2='313.9777726068111' /><line class='nw_edge' id='line.6217921.6226114.2'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='449.4968445408752' x2='375.4968445408752' y1='245.73888630340554' y2='311.73888630340554' /><line class='nw_edge' id='line.6217921.6226114.3'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='447.5' x2='373.5' y1='243.5' y2='309.5' /><line class='nw_edge' id='line.6217921.6226114.4'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='445.5031554591248' x2='371.5031554591248' y1='241.26111369659446' y2='307.26111369659446' /><line class='nw_edge' id='line.6217921.6226114.5'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='443.5063109182496' x2='369.5063109182496' y1='239.02222739318893' y2='305.0222273931889' /></g>
+<g class='nwlinkwrapper' id='edge.6219325.6226114'>
+<line class='nw_edge' id='line.6219325.6226114.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='433' x2='373'  y1='372' y2='309' />
+<line class='nw_edge' id='line.6219325.6226114.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='430.2413793103448' x2='370.2413793103448' y1='375.6034482758621' y2='312.6034482758621' /><line class='nw_edge' id='line.6219325.6226114.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='432.41379310344826' x2='372.41379310344826' y1='373.5344827586207' y2='310.5344827586207' /><line class='nw_edge' id='line.6219325.6226114.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='434.58620689655174' x2='374.58620689655174' y1='371.4655172413793' y2='308.4655172413793' /><line class='nw_edge' id='line.6219325.6226114.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='436.7586206896552' x2='376.7586206896552' y1='369.3965517241379' y2='306.3965517241379' /></g>
+<g class='nwlinkwrapper' id='edge.6223092.6226114'>
+<line class='nw_edge' id='line.6223092.6226114.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='531' x2='373'  y1='256' y2='309' />
+<line class='nw_edge' id='line.6223092.6226114.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='532.9311230818778' x2='374.9311230818778' y1='260.7663669233338' y2='313.7663669233338' /><line class='nw_edge' id='line.6223092.6226114.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='531.9770410272926' x2='373.9770410272926' y1='257.92212230777795' y2='310.92212230777795' /><line class='nw_edge' id='line.6223092.6226114.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='531.0229589727074' x2='373.0229589727074' y1='255.07787769222207' y2='308.07787769222205' /><line class='nw_edge' id='line.6223092.6226114.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='530.0688769181222' x2='372.0688769181222' y1='252.23363307666622' y2='305.2336330766662' /></g>
+<g class='nwlinkwrapper' id='edge.6223443.6226114'>
+<line class='nw_edge' id='line.6223443.6226114.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='332' x2='373'  y1='202' y2='309' />
+<line class='nw_edge' id='line.6223443.6226114.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='336.7020762466833' x2='377.7020762466833' y1='200.88985863444847' y2='307.88985863444844' /><line class='nw_edge' id='line.6223443.6226114.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='333.90069208222775' x2='374.90069208222775' y1='201.96328621148282' y2='308.9632862114828' /><line class='nw_edge' id='line.6223443.6226114.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='331.09930791777225' x2='372.09930791777225' y1='203.03671378851718' y2='310.0367137885172' /><line class='nw_edge' id='line.6223443.6226114.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='328.2979237533167' x2='369.2979237533167' y1='204.11014136555153' y2='311.11014136555156' /></g>
+</g>
+<g id='nodes'>
+<defs>
+    <filter id='filter_shadow'>
+        <feGaussianBlur stdDeviation='1' />
+    </filter>
+</defs>
+<defs>
+    <filter height='200%' id='filter_bg_text' width='200%' x='-50%' y='-50%'>
+        <feGaussianBlur stdDeviation='1.8' />
+    </filter>
+    <filter height='200%' id='filter_bg_textFlat' width='200%' x='-50%' y='-50%'>
+        <feGaussianBlur stdDeviation='0' />
+    </filter>
+</defs>
+<defs>
+    <linearGradient id='bubble_gradient1' x1='50%' x2='50%' y1='100%' y2='0%'>
+        <stop offset='0.2472' style='stop-color:#FAFAFA;' />
+        <stop offset='0.4517' style='stop-color:#A2A2A2;' />
+        <stop offset='0.6785' style='stop-color:#5E5E5E;' />
+        <stop offset='0.8975' style='stop-color:#3C3C3C;' />
+        <stop offset='1' style='stop-color:#383838;' />
+    </linearGradient>
+    <radialGradient cx='50%' cy='50%' id='bubble_gradient2' r='50%'>
+        <stop offset='0' style='stop-color:#FFFFFF;' />
+        <stop offset='0.3726' style='stop-color:#FDFDFD;' />
+        <stop offset='0.6026' style='stop-color:#EBEBEB;' />
+        <stop offset='0.7463' style='stop-color:#C4C4C4;' />
+        <stop offset='0.8581' style='stop-color:#888888;' />
+        <stop offset='0.9523' style='stop-color:#373737;' />
+        <stop offset='0.9926' style='stop-color:#090909;' />
+        <stop offset='1' style='stop-color:#000000;' />
+    </radialGradient>
+    <radialGradient cx='50%' cy='50%' id='bubble_gradientFbbb' r='50%'>
+        <stop offset='0' style='stop-color:#FFFFFF;' />
+        <stop offset='0.8400' style='stop-color:#FFFFFF;' />
+        <stop offset='0.8800' style='stop-color:#000000;' />
+        <stop offset='1' style='stop-color:#000000;' />
+    </radialGradient>
+</defs>
+<defs>
+    <linearGradient id='brilliance_gradient' x1='50%' x2='50%' y1='0%' y2='100%'>
+        <stop offset='0' style='stop-color:#FFFFFF;stop-opacity:1;' />
+        <stop offset='0.1' style='stop-color:#FFFFFF;stop-opacity:0.99;' />
+        <stop offset='1' style='stop-color:#FFFFFF;stop-opacity:0;' />
+    </linearGradient>
+</defs>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ACADSB' data-x_pos='372' data-y_pos='562' id='node.6221196'>
+<circle cx='372' cy='562' fill='#FFFFFF' r='20' />
+<circle cx='372' cy='562' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='372' cy='562' fill='rgb(255,0,0)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='390' y='544'>ACADSB</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='390' y='544'>ACADSB</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ADCY1' data-x_pos='436' data-y_pos='522' id='node.6215739'>
+<circle cx='436' cy='522' fill='#FFFFFF' r='20' />
+<circle cx='436' cy='522' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='436' cy='522' fill='rgb(255,175,101)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='454' y='504'>ADCY1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='454' y='504'>ADCY1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='AFF3' data-x_pos='516' data-y_pos='602' id='node.6225221'>
+<circle cx='516' cy='602' fill='#FFFFFF' r='20' />
+<circle cx='516' cy='602' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='516' cy='602' fill='rgb(178,171,0)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='534' y='584'>AFF3</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='534' y='584'>AFF3</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='AGR3' data-x_pos='332' data-y_pos='522' id='node.6216710'>
+<circle cx='332' cy='522' fill='#FFFFFF' r='20' />
+<circle cx='332' cy='522' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='332' cy='522' fill='rgb(187,255,101)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='350' y='504'>AGR3</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='350' y='504'>AGR3</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ANXA9' data-x_pos='268' data-y_pos='562' id='node.6221215'>
+<circle cx='268' cy='562' fill='#FFFFFF' r='20' />
+<circle cx='268' cy='562' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='268' cy='562' fill='rgb(14,178,0)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='286' y='544'>ANXA9</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='286' y='544'>ANXA9</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='APH1B' data-x_pos='444' data-y_pos='202' id='node.6213430'>
+<circle cx='444' cy='202' fill='#FFFFFF' r='20' />
+<circle cx='444' cy='202' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='444' cy='202' fill='rgb(101,255,163)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='462' y='184'>APH1B</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='462' y='184'>APH1B</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ARSG' data-x_pos='756' data-y_pos='138' id='node.6226194'>
+<circle cx='756' cy='138' fill='#FFFFFF' r='20' />
+<circle cx='756' cy='138' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='756' cy='138' fill='rgb(0,178,157)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='774' y='120'>ARSG</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='774' y='120'>ARSG</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='BMPR1B' data-x_pos='220' data-y_pos='402' id='node.6225965'>
+<circle cx='220' cy='402' fill='#FFFFFF' r='20' />
+<circle cx='220' cy='402' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='220' cy='402' fill='rgb(101,199,255)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='238' y='384'>BMPR1B</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='238' y='384'>BMPR1B</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='BTF3' data-x_pos='740' data-y_pos='250' id='node.6223307'>
+<circle cx='740' cy='250' fill='#FFFFFF' r='20' />
+<circle cx='740' cy='250' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='740' cy='250' fill='rgb(0,28,178)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='758' y='232'>BTF3</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='758' y='232'>BTF3</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='C5AR2' data-x_pos='484' data-y_pos='50' id='node.6228787'>
+<circle cx='484' cy='50' fill='#FFFFFF' r='20' />
+<circle cx='484' cy='50' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='484' cy='50' fill='rgb(150,101,255)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='502' y='32'>C5AR2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='502' y='32'>C5AR2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CAMLG' data-x_pos='412' data-y_pos='162' id='node.6215720'>
+<circle cx='412' cy='162' fill='#FFFFFF' r='20' />
+<circle cx='412' cy='162' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='412' cy='162' fill='rgb(239,117,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='430' y='144'>CAMLG</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='430' y='144'>CAMLG</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CAPN8' data-x_pos='476' data-y_pos='562' id='node.6220770'>
+<circle cx='476' cy='562' fill='#FFFFFF' r='20' />
+<circle cx='476' cy='562' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='476' cy='562' fill='rgb(239,125,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='494' y='544'>CAPN8</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='494' y='544'>CAPN8</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CLIC6' data-x_pos='708' data-y_pos='290' id='node.6220438'>
+<circle cx='708' cy='290' fill='#FFFFFF' r='20' />
+<circle cx='708' cy='290' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='708' cy='290' fill='rgb(239,134,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='726' y='272'>CLIC6</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='726' y='272'>CLIC6</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='COX6C' data-x_pos='660' data-y_pos='618' id='node.6227254'>
+<circle cx='660' cy='618' fill='#FFFFFF' r='20' />
+<circle cx='660' cy='618' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='660' cy='618' fill='rgb(239,143,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='678' y='600'>COX6C</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='678' y='600'>COX6C</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='DBNDD2' data-x_pos='724' data-y_pos='98' id='node.6221962'>
+<circle cx='724' cy='98' fill='#FFFFFF' r='20' />
+<circle cx='724' cy='98' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='724' cy='98' fill='rgb(239,151,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='742' y='80'>DBNDD2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='742' y='80'>DBNDD2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='DCDC2' data-x_pos='588' data-y_pos='90' id='node.6222966'>
+<circle cx='588' cy='90' fill='#FFFFFF' r='20' />
+<circle cx='588' cy='90' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='588' cy='90' fill='rgb(239,160,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='606' y='72'>DCDC2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='606' y='72'>DCDC2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='DNAJC12' data-x_pos='500' data-y_pos='458' id='node.6211842'>
+<circle cx='500' cy='458' fill='#FFFFFF' r='20' />
+<circle cx='500' cy='458' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='500' cy='458' fill='rgb(239,169,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='518' y='440'>DNAJC12</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='518' y='440'>DNAJC12</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='DNALI1' data-x_pos='599' data-y_pos='322' id='node.6215601'>
+<circle cx='599' cy='322' fill='#FFFFFF' r='20' />
+<circle cx='599' cy='322' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='599' cy='322' fill='rgb(239,177,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='617' y='304'>DNALI1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='617' y='304'>DNALI1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='DYNLRB2' data-x_pos='204' data-y_pos='186' id='node.6228247'>
+<circle cx='204' cy='186' fill='#FFFFFF' r='20' />
+<circle cx='204' cy='186' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='204' cy='186' fill='rgb(239,186,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='222' y='168'>DYNLRB2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='222' y='168'>DYNLRB2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ELP2' data-x_pos='764' data-y_pos='402' id='node.6226497'>
+<circle cx='764' cy='402' fill='#FFFFFF' r='20' />
+<circle cx='764' cy='402' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='764' cy='402' fill='rgb(239,195,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='782' y='384'>ELP2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='782' y='384'>ELP2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ERBB4' data-x_pos='433' data-y_pos='372' id='node.6219325'>
+<circle cx='433' cy='372' fill='#FFFFFF' r='20' />
+<circle cx='433' cy='372' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='433' cy='372' fill='rgb(239,203,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='451' y='354'>ERBB4</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='451' y='354'>ERBB4</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ESR1' data-x_pos='373' data-y_pos='309' id='node.6226114'>
+<circle cx='373' cy='309' fill='#FFFFFF' r='20' />
+<circle cx='373' cy='309' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='373' cy='309' fill='rgb(239,212,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='391' y='291'>ESR1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='391' y='291'>ESR1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='FAM187A' data-x_pos='684' data-y_pos='538' id='node.6218260'>
+<circle cx='684' cy='538' fill='#FFFFFF' r='20' />
+<circle cx='684' cy='538' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='684' cy='538' fill='rgb(239,220,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='702' y='520'>FAM187A</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='702' y='520'>FAM187A</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='FAM47E' data-x_pos='692' data-y_pos='58' id='node.6226261'>
+<circle cx='692' cy='58' fill='#FFFFFF' r='20' />
+<circle cx='692' cy='58' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='692' cy='58' fill='rgb(239,229,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='710' y='40'>FAM47E</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='710' y='40'>FAM47E</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='FAM81B' data-x_pos='652' data-y_pos='170' id='node.6214916'>
+<circle cx='652' cy='170' fill='#FFFFFF' r='20' />
+<circle cx='652' cy='170' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='652' cy='170' fill='rgb(239,238,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='670' y='152'>FAM81B</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='670' y='152'>FAM81B</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='FBXL17' data-x_pos='204' data-y_pos='618' id='node.6227565'>
+<circle cx='204' cy='618' fill='#FFFFFF' r='20' />
+<circle cx='204' cy='618' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='204' cy='618' fill='rgb(232,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='222' y='600'>FBXL17</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='222' y='600'>FBXL17</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='FSIP1' data-x_pos='548' data-y_pos='170' id='node.6214754'>
+<circle cx='548' cy='170' fill='#FFFFFF' r='20' />
+<circle cx='548' cy='170' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='548' cy='170' fill='rgb(223,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='566' y='152'>FSIP1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='566' y='152'>FSIP1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='GATA3' data-x_pos='531' data-y_pos='256' id='node.6223092'>
+<circle cx='531' cy='256' fill='#FFFFFF' r='20' />
+<circle cx='531' cy='256' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='531' cy='256' fill='rgb(215,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='549' y='238'>GATA3</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='549' y='238'>GATA3</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='GP2' data-x_pos='228' data-y_pos='226' id='node.6223426'>
+<circle cx='228' cy='226' fill='#FFFFFF' r='20' />
+<circle cx='228' cy='226' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='228' cy='226' fill='rgb(206,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='246' y='208'>GP2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='246' y='208'>GP2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='GREB1' data-x_pos='332' data-y_pos='202' id='node.6223443'>
+<circle cx='332' cy='202' fill='#FFFFFF' r='20' />
+<circle cx='332' cy='202' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='332' cy='202' fill='rgb(197,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='350' y='184'>GREB1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='350' y='184'>GREB1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='IL6ST' data-x_pos='228' data-y_pos='522' id='node.6223414'>
+<circle cx='228' cy='522' fill='#FFFFFF' r='20' />
+<circle cx='228' cy='522' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='228' cy='522' fill='rgb(189,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='246' y='504'>IL6ST</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='246' y='504'>IL6ST</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='IRS1' data-x_pos='395' data-y_pos='441' id='node.6216383'>
+<circle cx='395' cy='441' fill='#FFFFFF' r='20' />
+<circle cx='395' cy='441' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='395' cy='441' fill='rgb(180,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='413' y='423'>IRS1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='413' y='423'>IRS1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='KCNK15' data-x_pos='724' data-y_pos='578' id='node.6221998'>
+<circle cx='724' cy='578' fill='#FFFFFF' r='20' />
+<circle cx='724' cy='578' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='724' cy='578' fill='rgb(172,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='742' y='560'>KCNK15</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='742' y='560'>KCNK15</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='LYPD6' data-x_pos='516' data-y_pos='130' id='node.6218693'>
+<circle cx='516' cy='130' fill='#FFFFFF' r='20' />
+<circle cx='516' cy='130' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='516' cy='130' fill='rgb(163,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='534' y='112'>LYPD6</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='534' y='112'>LYPD6</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='MAPT' data-x_pos='692' data-y_pos='362' id='node.6219178'>
+<circle cx='692' cy='362' fill='#FFFFFF' r='20' />
+<circle cx='692' cy='362' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='692' cy='362' fill='rgb(154,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='710' y='344'>MAPT</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='710' y='344'>MAPT</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='MRPS30' data-x_pos='764' data-y_pos='618' id='node.6227018'>
+<circle cx='764' cy='618' fill='#FFFFFF' r='20' />
+<circle cx='764' cy='618' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='764' cy='618' fill='rgb(146,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='782' y='600'>MRPS30</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='782' y='600'>MRPS30</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='NKAIN1' data-x_pos='620' data-y_pos='578' id='node.6222199'>
+<circle cx='620' cy='578' fill='#FFFFFF' r='20' />
+<circle cx='620' cy='578' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='620' cy='578' fill='rgb(137,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='638' y='560'>NKAIN1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='638' y='560'>NKAIN1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='NME5' data-x_pos='396' data-y_pos='482' id='node.6213999'>
+<circle cx='396' cy='482' fill='#FFFFFF' r='20' />
+<circle cx='396' cy='482' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='396' cy='482' fill='rgb(128,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='414' y='464'>NME5</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='414' y='464'>NME5</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='NXNL2' data-x_pos='484' data-y_pos='90' id='node.6222569'>
+<circle cx='484' cy='90' fill='#FFFFFF' r='20' />
+<circle cx='484' cy='90' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='484' cy='90' fill='rgb(120,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='502' y='72'>NXNL2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='502' y='72'>NXNL2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='PDZK1' data-x_pos='268' data-y_pos='122' id='node.6219314'>
+<circle cx='268' cy='122' fill='#FFFFFF' r='20' />
+<circle cx='268' cy='122' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='268' cy='122' fill='rgb(117,239,123)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='286' y='104'>PDZK1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='286' y='104'>PDZK1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='PGR' data-x_pos='447' data-y_pos='243' id='node.6217921'>
+<circle cx='447' cy='243' fill='#FFFFFF' r='20' />
+<circle cx='447' cy='243' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='447' cy='243' fill='rgb(117,239,131)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='465' y='225'>PGR</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='465' y='225'>PGR</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='C9orf116' data-x_pos='308' data-y_pos='602' id='node.6225664'>
+<circle cx='308' cy='602' fill='#FFFFFF' r='20' />
+<circle cx='308' cy='602' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='308' cy='602' fill='rgb(117,239,140)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='326' y='584'>C9orf116</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='326' y='584'>C9orf116</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='PLIN5' data-x_pos='228' data-y_pos='82' id='node.6223498'>
+<circle cx='228' cy='82' fill='#FFFFFF' r='20' />
+<circle cx='228' cy='82' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='228' cy='82' fill='rgb(117,239,148)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='246' y='64'>PLIN5</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='246' y='64'>PLIN5</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='RERG' data-x_pos='556' data-y_pos='210' id='node.6212993'>
+<circle cx='556' cy='210' fill='#FFFFFF' r='20' />
+<circle cx='556' cy='210' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='556' cy='210' fill='rgb(117,239,157)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='574' y='192'>RERG</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='574' y='192'>RERG</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='RGS22' data-x_pos='708' data-y_pos='458' id='node.6220450'>
+<circle cx='708' cy='458' fill='#FFFFFF' r='20' />
+<circle cx='708' cy='458' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='708' cy='458' fill='rgb(117,239,166)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='726' y='440'>RGS22</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='726' y='440'>RGS22</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='RPS27L' data-x_pos='580' data-y_pos='538' id='node.6218370'>
+<circle cx='580' cy='538' fill='#FFFFFF' r='20' />
+<circle cx='580' cy='538' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='580' cy='538' fill='rgb(117,239,174)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='598' y='520'>RPS27L</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='598' y='520'>RPS27L</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='RSPH1' data-x_pos='540' data-y_pos='421' id='node.6215268'>
+<circle cx='540' cy='421' fill='#FFFFFF' r='20' />
+<circle cx='540' cy='421' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='540' cy='421' fill='rgb(117,239,183)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='558' y='403'>RSPH1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='558' y='403'>RSPH1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SCUBE2' data-x_pos='292' data-y_pos='482' id='node.6216883'>
+<circle cx='292' cy='482' fill='#FFFFFF' r='20' />
+<circle cx='292' cy='482' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='292' cy='482' fill='rgb(117,239,192)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='310' y='464'>SCUBE2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='310' y='464'>SCUBE2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SERPINA11' data-x_pos='620' data-y_pos='130' id='node.6218748'>
+<circle cx='620' cy='130' fill='#FFFFFF' r='20' />
+<circle cx='620' cy='130' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='620' cy='130' fill='rgb(117,239,200)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='638' y='112'>SERPINA11</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='638' y='112'>SERPINA11</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SERPINA5' data-x_pos='284' data-y_pos='442' id='node.6218559'>
+<circle cx='284' cy='442' fill='#FFFFFF' r='20' />
+<circle cx='284' cy='442' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='284' cy='442' fill='rgb(117,239,209)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='302' y='424'>SERPINA5</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='302' y='424'>SERPINA5</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SLC27A2' data-x_pos='636' data-y_pos='250' id='node.6214205'>
+<circle cx='636' cy='250' fill='#FFFFFF' r='20' />
+<circle cx='636' cy='250' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='636' cy='250' fill='rgb(117,239,218)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='654' y='232'>SLC27A2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='654' y='232'>SLC27A2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SLC39A6' data-x_pos='644' data-y_pos='498' id='node.6214280'>
+<circle cx='644' cy='498' fill='#FFFFFF' r='20' />
+<circle cx='644' cy='498' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='644' cy='498' fill='rgb(117,239,226)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='662' y='480'>SLC39A6</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='662' y='480'>SLC39A6</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SLC7A2' data-x_pos='604' data-y_pos='458' id='node.6211120'>
+<circle cx='604' cy='458' fill='#FFFFFF' r='20' />
+<circle cx='604' cy='458' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='604' cy='458' fill='rgb(117,239,235)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='622' y='440'>SLC7A2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='622' y='440'>SLC7A2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SPATA18' data-x_pos='660' data-y_pos='210' id='node.6215487'>
+<circle cx='660' cy='210' fill='#FFFFFF' r='20' />
+<circle cx='660' cy='210' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='660' cy='210' fill='rgb(117,235,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='678' y='192'>SPATA18</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='678' y='192'>SPATA18</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SPATA4' data-x_pos='324' data-y_pos='362' id='node.6214753'>
+<circle cx='324' cy='362' fill='#FFFFFF' r='20' />
+<circle cx='324' cy='362' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='324' cy='362' fill='rgb(117,226,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='342' y='344'>SPATA4</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='342' y='344'>SPATA4</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SYBU' data-x_pos='220' data-y_pos='362' id='node.6226191'>
+<circle cx='220' cy='362' fill='#FFFFFF' r='20' />
+<circle cx='220' cy='362' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='220' cy='362' fill='rgb(117,218,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='238' y='344'>SYBU</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='238' y='344'>SYBU</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TBC1D9' data-x_pos='764' data-y_pos='178' id='node.6226350'>
+<circle cx='764' cy='178' fill='#FFFFFF' r='20' />
+<circle cx='764' cy='178' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='764' cy='178' fill='rgb(117,209,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='782' y='160'>TBC1D9</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='782' y='160'>TBC1D9</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TCTN1' data-x_pos='332' data-y_pos='82' id='node.6224550'>
+<circle cx='332' cy='82' fill='#FFFFFF' r='20' />
+<circle cx='332' cy='82' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='332' cy='82' fill='rgb(117,200,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='350' y='64'>TCTN1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='350' y='64'>TCTN1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='THSD4' data-x_pos='372' data-y_pos='122' id='node.6219789'>
+<circle cx='372' cy='122' fill='#FFFFFF' r='20' />
+<circle cx='372' cy='122' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='372' cy='122' fill='rgb(117,192,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='390' y='104'>THSD4</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='390' y='104'>THSD4</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TMEM144' data-x_pos='308' data-y_pos='162' id='node.6215651'>
+<circle cx='308' cy='162' fill='#FFFFFF' r='20' />
+<circle cx='308' cy='162' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='308' cy='162' fill='rgb(117,183,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='326' y='144'>TMEM144</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='326' y='144'>TMEM144</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TMEM26' data-x_pos='748' data-y_pos='498' id='node.6224723'>
+<circle cx='748' cy='498' fill='#FFFFFF' r='20' />
+<circle cx='748' cy='498' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='748' cy='498' fill='rgb(117,174,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='766' y='480'>TMEM26</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='766' y='480'>TMEM26</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TPRG1' data-x_pos='268' data-y_pos='322' id='node.6219205'>
+<circle cx='268' cy='322' fill='#FFFFFF' r='20' />
+<circle cx='268' cy='322' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='268' cy='322' fill='rgb(117,166,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='286' y='304'>TPRG1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='286' y='304'>TPRG1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TRAM1L1' data-x_pos='300' data-y_pos='266' id='node.6216771'>
+<circle cx='300' cy='266' fill='#FFFFFF' r='20' />
+<circle cx='300' cy='266' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='300' cy='266' fill='rgb(117,157,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='318' y='248'>TRAM1L1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='318' y='248'>TRAM1L1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TTC39A' data-x_pos='412' data-y_pos='602' id='node.6225610'>
+<circle cx='412' cy='602' fill='#FFFFFF' r='20' />
+<circle cx='412' cy='602' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='412' cy='602' fill='rgb(117,148,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='430' y='584'>TTC39A</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='430' y='584'>TTC39A</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='WDR17' data-x_pos='324' data-y_pos='402' id='node.6214752'>
+<circle cx='324' cy='402' fill='#FFFFFF' r='20' />
+<circle cx='324' cy='402' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='324' cy='402' fill='rgb(117,140,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='342' y='384'>WDR17</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='342' y='384'>WDR17</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ZMYND10' data-x_pos='656' data-y_pos='421' id='node.6212077'>
+<circle cx='656' cy='421' fill='#FFFFFF' r='20' />
+<circle cx='656' cy='421' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='656' cy='421' fill='rgb(117,131,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='674' y='403'>ZMYND10</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='674' y='403'>ZMYND10</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ZNF214' data-x_pos='540' data-y_pos='498' id='node.6214676'>
+<circle cx='540' cy='498' fill='#FFFFFF' r='20' />
+<circle cx='540' cy='498' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='540' cy='498' fill='rgb(117,123,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='558' y='480'>ZNF214</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='558' y='480'>ZNF214</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TP53' data-x_pos='516' data-y_pos='362' id='node.6214292'>
+<circle cx='516' cy='362' fill='#FFFFFF' r='20' />
+<circle cx='516' cy='362' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='516' cy='362' fill='rgb(117,117,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='534' y='344'>TP53</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='534' y='344'>TP53</text>
+</g>
+</g>
+</svg>

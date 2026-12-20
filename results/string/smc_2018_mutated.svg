@@ -1,0 +1,420 @@
+<svg class='notselectable nwlinkhovertoggle' height='716' id='svg_network_image' width='975' style='vertical-align:top;' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink'>
+<style type='text/css'><![CDATA[
+.nwbubblecoloredcircle { opacity: 0.4; }
+.nwbubbletransparentdcircle { opacity: 0.1; }
+.nwnodecontainer:hover { cursor: pointer; }
+.nwnodecontainer:hover .nwbubblecoloredcircle { opacity: 0.2; }
+.nwnodecontainerselected .nwbubblecoloredcircle { fill: rgb(255,0,0) !important; }
+.nwnodecontainerwhiteout .nwbubblecoloredcircle { fill: rgb(255,255,255) !important; }
+.nwarrowsign { pointer-events: none; }
+text { font-family: Arial; font-size: 12px; }
+.nwlinkhovertoggle .nwlinkwrapper:hover { cursor: pointer; }
+]]></style>
+<g id='edges'>
+<g class='nwlinkwrapper' id='edge.6211606.6225463'>
+<line class='nw_edge' id='line.6211606.6225463.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='759' x2='509'  y1='337' y2='383' />
+<line class='nw_edge' id='line.6211606.6225463.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='760.0428865116362' x2='510.0428865116362' y1='340.4504701719359' y2='386.4504701719359' /><line class='nw_edge' id='line.6211606.6225463.2'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='759.5' x2='509.5' y1='337.5' y2='383.5' /><line class='nw_edge' id='line.6211606.6225463.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='758.9571134883638' x2='508.9571134883638' y1='334.5495298280641' y2='380.5495298280641' /></g>
+<g class='nwlinkwrapper' id='edge.6211606.6226131'>
+<line class='nw_edge' id='line.6211606.6226131.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='759' x2='656'  y1='337' y2='329' />
+<line class='nw_edge' id='line.6211606.6226131.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='759.1515349340564' x2='656.1515349340564' y1='341.98648772402385' y2='333.98648772402385' /><line class='nw_edge' id='line.6211606.6226131.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='759.3838449780188' x2='656.3838449780188' y1='338.99549590800797' y2='330.99549590800797' /><line class='nw_edge' id='line.6211606.6226131.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='759.6161550219812' x2='656.6161550219812' y1='336.00450409199203' y2='328.00450409199203' /><line class='nw_edge' id='line.6211606.6226131.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='759.8484650659436' x2='656.8484650659436' y1='333.01351227597615' y2='325.01351227597615' /></g>
+<g class='nwlinkwrapper' id='edge.6211969.6226393'>
+<line class='nw_edge' id='line.6211969.6226393.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='574' x2='584'  y1='249' y2='50' />
+<line class='nw_edge' id='line.6211969.6226393.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='573.0018903122743' x2='583.0018903122743' y1='249.42471810614444' y2='50.42471810614444' /><line class='nw_edge' id='line.6211969.6226393.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='575.9981096877257' x2='585.9981096877257' y1='249.57528189385556' y2='50.57528189385556' /></g>
+<g class='nwlinkwrapper' id='edge.6211969.6224013'>
+<line class='nw_edge' id='line.6211969.6224013.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='574' x2='435'  y1='249' y2='196' />
+<line class='nw_edge' id='line.6211969.6224013.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='573.9655877290211' x2='434.96558772902114' y1='250.90157180502007' y2='197.90157180502007' /><line class='nw_edge' id='line.6211969.6224013.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='575.0344122709789' x2='436.03441227097886' y1='248.09842819497993' y2='195.09842819497993' /></g>
+<g class='nwlinkwrapper' id='edge.6211969.6223909'>
+<line class='nw_edge' id='line.6211969.6223909.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='574' x2='621'  y1='249' y2='458' />
+<line class='nw_edge' id='line.6211969.6223909.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='577.4269042278694' x2='624.4269042278694' y1='248.8417966568906' y2='457.8417966568906' /><line class='nw_edge' id='line.6211969.6223909.2'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='574.5' x2='621.5' y1='249.5' y2='458.5' /><line class='nw_edge' id='line.6211969.6223909.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='571.5730957721306' x2='618.5730957721306' y1='250.1582033431094' y2='459.1582033431094' /></g>
+<g class='nwlinkwrapper' id='edge.6211969.6225463'>
+<line class='nw_edge' id='line.6211969.6225463.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='574' x2='509'  y1='249' y2='383' />
+<line class='nw_edge' id='line.6211969.6225463.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='575.8496013267035' x2='510.8496013267034' y1='250.15465735996807' y2='384.1546573599681' /><line class='nw_edge' id='line.6211969.6225463.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='573.1503986732965' x2='508.1503986732966' y1='248.84534264003193' y2='382.8453426400319' /></g>
+<g class='nwlinkwrapper' id='edge.6211969.6221369'>
+<line class='nw_edge' id='line.6211969.6221369.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='574' x2='680'  y1='249' y2='173' />
+<line class='nw_edge' id='line.6211969.6221369.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='573.6259683400576' x2='679.6259683400576' y1='248.28095584271188' y2='172.28095584271188' /><line class='nw_edge' id='line.6211969.6221369.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='575.3740316599424' x2='681.3740316599424' y1='250.71904415728812' y2='174.71904415728812' /></g>
+<g class='nwlinkwrapper' id='edge.6211969.6212515'>
+<line class='nw_edge' id='line.6211969.6212515.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='574' x2='679'  y1='249' y2='102' />
+<line class='nw_edge' id='line.6211969.6212515.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='573.2793997931899' x2='678.2793997931899' y1='248.62814270942135' y2='101.62814270942135' /><line class='nw_edge' id='line.6211969.6212515.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='575.7206002068101' x2='680.7206002068101' y1='250.37185729057865' y2='103.37185729057865' /></g>
+<g class='nwlinkwrapper' id='edge.6212515.6226393'>
+<line class='nw_edge' id='line.6212515.6226393.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='679' x2='584'  y1='102' y2='50' />
+<line class='nw_edge' id='line.6212515.6226393.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='678.7797817706457' x2='583.7797817706457' y1='103.81578330362788' y2='51.815783303627875' /><line class='nw_edge' id='line.6212515.6226393.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='680.2202182293543' x2='585.2202182293543' y1='101.18421669637212' y2='49.184216696372125' /></g>
+<g class='nwlinkwrapper' id='edge.6212515.6226131'>
+<line class='nw_edge' id='line.6212515.6226131.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='679' x2='656'  y1='102' y2='329' />
+<line class='nw_edge' id='line.6212515.6226131.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='680.9923592325539' x2='657.9923592325539' y1='102.65120820417947' y2='329.65120820417945' /><line class='nw_edge' id='line.6212515.6226131.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='678.0076407674461' x2='655.0076407674461' y1='102.34879179582053' y2='329.34879179582055' /></g>
+<g class='nwlinkwrapper' id='edge.6212515.6218859'>
+<line class='nw_edge' id='line.6212515.6218859.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='679' x2='524'  y1='102' y2='181' />
+<line class='nw_edge' id='line.6212515.6218859.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='680.1811469816415' x2='525.1811469816415' y1='103.83642762220805' y2='182.83642762220805' /><line class='nw_edge' id='line.6212515.6218859.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='678.8188530183585' x2='523.8188530183585' y1='101.16357237779195' y2='180.16357237779195' /></g>
+<g class='nwlinkwrapper' id='edge.6212515.6221369'>
+<line class='nw_edge' id='line.6212515.6221369.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='679' x2='680'  y1='102' y2='173' />
+<line class='nw_edge' id='line.6212515.6221369.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='680.9998512421279' x2='681.9998512421279' y1='102.47887533461791' y2='173.47887533461792' /><line class='nw_edge' id='line.6212515.6221369.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='678.0001487578721' x2='679.0001487578721' y1='102.52112466538209' y2='173.52112466538208' /></g>
+<g class='nwlinkwrapper' id='edge.6213546.6223909'>
+<line class='nw_edge' id='line.6213546.6223909.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='736' x2='621'  y1='432' y2='458' />
+<line class='nw_edge' id='line.6213546.6223909.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='737.1615635683277' x2='622.1615635683277' y1='435.4261465522187' y2='461.4261465522187' /><line class='nw_edge' id='line.6213546.6223909.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='736.5' x2='621.5' y1='432.5' y2='458.5' /><line class='nw_edge' id='line.6213546.6223909.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='735.8384364316723' x2='620.8384364316723' y1='429.5738534477813' y2='455.5738534477813' /></g>
+<g class='nwlinkwrapper' id='edge.6213546.6226131'>
+<line class='nw_edge' id='line.6213546.6226131.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='736' x2='656'  y1='432' y2='329' />
+<line class='nw_edge' id='line.6213546.6226131.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='732.9460579015935' x2='652.9460579015935' y1='435.26034337740316' y2='332.26034337740316' /><line class='nw_edge' id='line.6213546.6226131.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='735.3153526338644' x2='655.3153526338644' y1='433.42011445913437' y2='330.42011445913437' /><line class='nw_edge' id='line.6213546.6226131.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='737.6846473661356' x2='657.6846473661356' y1='431.57988554086563' y2='328.57988554086563' /><line class='nw_edge' id='line.6213546.6226131.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='740.0539420984065' x2='660.0539420984065' y1='429.73965662259684' y2='326.73965662259684' /></g>
+<g class='nwlinkwrapper' id='edge.6214292.6214522'>
+<line class='nw_edge' id='line.6214292.6214522.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='404' x2='334'  y1='540' y2='443' />
+<line class='nw_edge' id='line.6214292.6214522.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='402.0673011650644' x2='332.0673011650644' y1='542.2555558602628' y2='445.2555558602628' /><line class='nw_edge' id='line.6214292.6214522.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='404.5' x2='334.5' y1='540.5' y2='443.5' /><line class='nw_edge' id='line.6214292.6214522.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='406.9326988349356' x2='336.9326988349356' y1='538.7444441397372' y2='441.7444441397372' /></g>
+<g class='nwlinkwrapper' id='edge.6214292.6230209'>
+<line class='nw_edge' id='line.6214292.6230209.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='404' x2='285'  y1='540' y2='592' />
+<line class='nw_edge' id='line.6214292.6230209.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='405.1006222684834' x2='286.1006222684834' y1='541.8745009605678' y2='593.8745009605678' /><line class='nw_edge' id='line.6214292.6230209.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='403.8993777315166' x2='284.8993777315166' y1='539.1254990394322' y2='591.1254990394322' /></g>
+<g class='nwlinkwrapper' id='edge.6214292.6217559'>
+<line class='nw_edge' id='line.6214292.6217559.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='404' x2='425'  y1='540' y2='671' />
+<line class='nw_edge' id='line.6214292.6217559.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='408.94327098930756' x2='429.94327098930756' y1='539.7877199177445' y2='670.7877199177445' /><line class='nw_edge' id='line.6214292.6217559.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='405.9810903297692' x2='426.9810903297692' y1='540.2625733059149' y2='671.2625733059149' /><line class='nw_edge' id='line.6214292.6217559.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='403.0189096702308' x2='424.0189096702308' y1='540.7374266940851' y2='671.7374266940851' /><line class='nw_edge' id='line.6214292.6217559.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='400.05672901069244' x2='421.05672901069244' y1='541.2122800822555' y2='672.2122800822555' /></g>
+<g class='nwlinkwrapper' id='edge.6214292.6225463'>
+<line class='nw_edge' id='line.6214292.6225463.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='404' x2='509'  y1='540' y2='383' />
+<line class='nw_edge' id='line.6214292.6225463.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='400.7594431281261' x2='505.7594431281261' y1='537.9983536844155' y2='380.9983536844156' /><line class='nw_edge' id='line.6214292.6225463.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='403.25314770937536' x2='508.25314770937536' y1='539.6661178948052' y2='382.6661178948052' /><line class='nw_edge' id='line.6214292.6225463.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='405.74685229062464' x2='510.74685229062464' y1='541.3338821051948' y2='384.3338821051948' /><line class='nw_edge' id='line.6214292.6225463.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='408.2405568718739' x2='513.2405568718739' y1='543.0016463155845' y2='386.0016463155844' /></g>
+<g class='nwlinkwrapper' id='edge.6214292.6223599'>
+<line class='nw_edge' id='line.6214292.6223599.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='404' x2='519'  y1='540' y2='503' />
+<line class='nw_edge' id='line.6214292.6223599.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='403.1217529649295' x2='518.1217529649294' y1='536.2162592153213' y2='499.2162592153213' /><line class='nw_edge' id='line.6214292.6223599.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='404.04058432164317' x2='519.0405843216431' y1='539.0720864051071' y2='502.07208640510714' /><line class='nw_edge' id='line.6214292.6223599.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='404.95941567835683' x2='519.9594156783569' y1='541.9279135948929' y2='504.92791359489286' /><line class='nw_edge' id='line.6214292.6223599.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='405.8782470350705' x2='520.8782470350706' y1='544.7837407846787' y2='507.7837407846787' /></g>
+<g class='nwlinkwrapper' id='edge.6214522.6225463'>
+<line class='nw_edge' id='line.6214522.6225463.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='334' x2='509'  y1='443' y2='383' />
+<line class='nw_edge' id='line.6214522.6225463.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='333.52702702702703' x2='508.52702702702703' y1='440.6621621621622' y2='380.6621621621622' /><line class='nw_edge' id='line.6214522.6225463.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='334.5' x2='509.5' y1='443.5' y2='383.5' /><line class='nw_edge' id='line.6214522.6225463.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='335.47297297297297' x2='510.47297297297297' y1='446.3378378378378' y2='386.3378378378378' /></g>
+<g class='nwlinkwrapper' id='edge.6218859.6226131'>
+<line class='nw_edge' id='line.6218859.6226131.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='524' x2='656'  y1='181' y2='329' />
+<line class='nw_edge' id='line.6218859.6226131.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='525.6194431517027' x2='657.6194431517027' y1='180.5015777295624' y2='328.50157772956237' /><line class='nw_edge' id='line.6218859.6226131.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='523.3805568482973' x2='655.3805568482973' y1='182.4984222704376' y2='330.49842227043763' /></g>
+<g class='nwlinkwrapper' id='edge.6218859.6225463'>
+<line class='nw_edge' id='line.6218859.6225463.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='524' x2='509'  y1='181' y2='383' />
+<line class='nw_edge' id='line.6218859.6225463.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='527.491762802424' x2='512.4917628024241' y1='181.72216060414038' y2='383.7221606041404' /><line class='nw_edge' id='line.6218859.6225463.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='524.5' x2='509.5' y1='181.5' y2='383.5' /><line class='nw_edge' id='line.6218859.6225463.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='521.508237197576' x2='506.50823719757597' y1='181.27783939585962' y2='383.2778393958596' /></g>
+<g class='nwlinkwrapper' id='edge.6218859.6226393'>
+<line class='nw_edge' id='line.6218859.6226393.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='524' x2='584'  y1='181' y2='50' />
+<line class='nw_edge' id='line.6218859.6226393.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='523.1362385167595' x2='583.1362385167595' y1='180.87537641988985' y2='49.87537641988984' /><line class='nw_edge' id='line.6218859.6226393.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='525.8637614832405' x2='585.8637614832405' y1='182.12462358011015' y2='51.12462358011016' /></g>
+<g class='nwlinkwrapper' id='edge.6218859.6221369'>
+<line class='nw_edge' id='line.6218859.6221369.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='524' x2='680'  y1='181' y2='173' />
+<line class='nw_edge' id='line.6218859.6221369.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='524.4231778720402' x2='680.4231778720402' y1='180.0019685047851' y2='172.0019685047851' /><line class='nw_edge' id='line.6218859.6221369.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='524.5768221279598' x2='680.5768221279598' y1='182.9980314952149' y2='174.9980314952149' /></g>
+<g class='nwlinkwrapper' id='edge.6218859.6221078'>
+<line class='nw_edge' id='line.6218859.6221078.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='524' x2='415'  y1='181' y2='95' />
+<line class='nw_edge' id='line.6218859.6221078.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='521.712651694285' x2='412.71265169428506' y1='185.03280192235965' y2='99.03280192235964' /><line class='nw_edge' id='line.6218859.6221078.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='523.570883898095' x2='414.570883898095' y1='182.67760064078655' y2='96.67760064078655' /><line class='nw_edge' id='line.6218859.6221078.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='525.429116101905' x2='416.429116101905' y1='180.32239935921345' y2='94.32239935921345' /><line class='nw_edge' id='line.6218859.6221078.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='527.287348305715' x2='418.28734830571494' y1='177.96719807764035' y2='91.96719807764036' /></g>
+<g class='nwlinkwrapper' id='edge.6218859.6224013'>
+<line class='nw_edge' id='line.6218859.6224013.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='524' x2='435'  y1='181' y2='196' />
+<line class='nw_edge' id='line.6218859.6224013.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='525.2478793983004' x2='436.24787939830037' y1='185.93741776324902' y2='200.93741776324902' /><line class='nw_edge' id='line.6218859.6224013.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='524.7492931327668' x2='435.7492931327668' y1='182.97913925441634' y2='197.97913925441634' /><line class='nw_edge' id='line.6218859.6224013.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='524.2507068672332' x2='435.2507068672332' y1='180.02086074558366' y2='195.02086074558366' /><line class='nw_edge' id='line.6218859.6224013.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='523.7521206016996' x2='434.75212060169963' y1='177.06258223675098' y2='192.06258223675098' /></g>
+<g class='nwlinkwrapper' id='edge.6221078.6224013'>
+<line class='nw_edge' id='line.6221078.6224013.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='415' x2='435'  y1='95' y2='196' />
+<line class='nw_edge' id='line.6221078.6224013.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='419.91428602828535' x2='439.91428602828535' y1='94.62588395479499' y2='195.62588395479497' /><line class='nw_edge' id='line.6221078.6224013.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='416.9714286760951' x2='436.9714286760951' y1='95.20862798493167' y2='196.20862798493167' /><line class='nw_edge' id='line.6221078.6224013.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='414.0285713239049' x2='434.0285713239049' y1='95.79137201506833' y2='196.79137201506833' /><line class='nw_edge' id='line.6221078.6224013.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='411.08571397171465' x2='431.08571397171465' y1='96.37411604520501' y2='197.37411604520503' /></g>
+<g class='nwlinkwrapper' id='edge.6221369.6224013'>
+<line class='nw_edge' id='line.6221369.6224013.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='680' x2='435'  y1='173' y2='196' />
+<line class='nw_edge' id='line.6221369.6224013.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='680.6401998912702' x2='435.6401998912702' y1='174.99343362439976' y2='197.99343362439976' /><line class='nw_edge' id='line.6221369.6224013.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='680.3598001087298' x2='435.3598001087298' y1='172.00656637560024' y2='195.00656637560024' /></g>
+<g class='nwlinkwrapper' id='edge.6221369.6226131'>
+<line class='nw_edge' id='line.6221369.6226131.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='680' x2='656'  y1='173' y2='329' />
+<line class='nw_edge' id='line.6221369.6226131.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='681.982557546476' x2='657.982557546476' y1='173.7280857763809' y2='329.7280857763809' /><line class='nw_edge' id='line.6221369.6226131.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='679.017442453524' x2='655.017442453524' y1='173.2719142236191' y2='329.2719142236191' /></g>
+<g class='nwlinkwrapper' id='edge.6221369.6226393'>
+<line class='nw_edge' id='line.6221369.6226393.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='680' x2='584'  y1='173' y2='50' />
+<line class='nw_edge' id='line.6221369.6226393.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='679.3175263247724' x2='583.3175263247724' y1='174.42290628310448' y2='51.422906283104474' /><line class='nw_edge' id='line.6221369.6226393.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='681.6824736752276' x2='585.6824736752276' y1='172.57709371689552' y2='49.577093716895526' /></g>
+<g class='nwlinkwrapper' id='edge.6222679.6230209'>
+<line class='nw_edge' id='line.6222679.6230209.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='22' x1='178' x2='285'  y1='649' y2='592' />
+<line class='nw_edge' id='line.6222679.6230209.1'  stroke='rgb(0,180,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='174.97379954170722' x2='281.9737995417072' y1='642.8806412449592' y2='585.8806412449592' /><line class='nw_edge' id='line.6222679.6230209.2'  stroke='rgb(255,0,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='176.38427972502433' x2='283.3842797250243' y1='645.5283847469755' y2='588.5283847469755' /><line class='nw_edge' id='line.6222679.6230209.3'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='177.79475990834143' x2='284.79475990834146' y1='648.1761282489919' y2='591.1761282489919' /><line class='nw_edge' id='line.6222679.6230209.4'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='179.20524009165857' x2='286.20524009165854' y1='650.8238717510081' y2='593.8238717510081' /><line class='nw_edge' id='line.6222679.6230209.5'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='180.61572027497567' x2='287.6157202749757' y1='653.4716152530245' y2='596.4716152530245' /><line class='nw_edge' id='line.6222679.6230209.6'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='182.02620045829278' x2='289.0262004582928' y1='656.1193587550408' y2='599.1193587550408' /></g>
+<g class='nwlinkwrapper' id='edge.6223599.6223909'>
+<line class='nw_edge' id='line.6223599.6223909.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='519' x2='621'  y1='503' y2='458' />
+<line class='nw_edge' id='line.6223599.6223909.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='518.2890793802711' x2='620.2890793802711' y1='500.7552465952812' y2='455.7552465952812' /><line class='nw_edge' id='line.6223599.6223909.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='519.5' x2='621.5' y1='503.5' y2='458.5' /><line class='nw_edge' id='line.6223599.6223909.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='520.7109206197289' x2='622.7109206197289' y1='506.2447534047188' y2='461.2447534047188' /></g>
+<g class='nwlinkwrapper' id='edge.6223599.6226131'>
+<line class='nw_edge' id='line.6223599.6226131.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='519' x2='656'  y1='503' y2='329' />
+<line class='nw_edge' id='line.6223599.6226131.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='517.1429264547264' x2='654.1429264547264' y1='501.6441432430892' y2='327.6441432430892' /><line class='nw_edge' id='line.6223599.6226131.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='519.5' x2='656.5' y1='503.5' y2='329.5' /><line class='nw_edge' id='line.6223599.6226131.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='521.8570735452736' x2='658.8570735452736' y1='505.3558567569108' y2='331.3558567569108' /></g>
+<g class='nwlinkwrapper' id='edge.6223599.6225463'>
+<line class='nw_edge' id='line.6223599.6225463.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='519' x2='509'  y1='503' y2='383' />
+<line class='nw_edge' id='line.6223599.6225463.1'  stroke='rgb(140,140,255)'  stroke-opacity='0.8' stroke-width='1.5' x1='515.0155440878981' x2='505.01554408789804' y1='503.87370465934185' y2='383.87370465934185' /><line class='nw_edge' id='line.6223599.6225463.2'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='518.0051813626327' x2='508.0051813626327' y1='503.6245682197806' y2='383.6245682197806' /><line class='nw_edge' id='line.6223599.6225463.3'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='520.9948186373673' x2='510.9948186373673' y1='503.3754317802194' y2='383.3754317802194' /><line class='nw_edge' id='line.6223599.6225463.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='523.9844559121019' x2='513.9844559121019' y1='503.12629534065815' y2='383.12629534065815' /></g>
+<g class='nwlinkwrapper' id='edge.6223733.6225463'>
+<line class='nw_edge' id='line.6223733.6225463.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='674' x2='509'  y1='596' y2='383' />
+<line class='nw_edge' id='line.6223733.6225463.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='673.3141752815734' x2='508.31417528157334' y1='597.4185966128657' y2='384.4185966128657' /><line class='nw_edge' id='line.6223733.6225463.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='675.6858247184266' x2='510.68582471842666' y1='595.5814033871343' y2='382.5814033871343' /></g>
+<g class='nwlinkwrapper' id='edge.6223909.6226131'>
+<line class='nw_edge' id='line.6223909.6226131.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='13' x1='621' x2='656'  y1='458' y2='329' />
+<line class='nw_edge' id='line.6223909.6226131.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='618.6046751341887' x2='653.6046751341887' y1='457.71444674183414' y2='328.71444674183414' /><line class='nw_edge' id='line.6223909.6226131.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='621.5' x2='656.5' y1='458.5' y2='329.5' /><line class='nw_edge' id='line.6223909.6226131.3'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='624.3953248658113' x2='659.3953248658113' y1='459.28555325816586' y2='330.28555325816586' /></g>
+<g class='nwlinkwrapper' id='edge.6223909.6225463'>
+<line class='nw_edge' id='line.6223909.6225463.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='621' x2='509'  y1='458' y2='383' />
+<line class='nw_edge' id='line.6223909.6225463.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='618.9961502479533' x2='506.99615024795327' y1='462.23908229638977' y2='387.23908229638977' /><line class='nw_edge' id='line.6223909.6225463.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='620.6653834159845' x2='508.6653834159844' y1='459.74636076546324' y2='384.74636076546324' /><line class='nw_edge' id='line.6223909.6225463.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='622.3346165840155' x2='510.3346165840156' y1='457.25363923453676' y2='382.25363923453676' /><line class='nw_edge' id='line.6223909.6225463.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='624.0038497520467' x2='512.0038497520468' y1='454.76091770361023' y2='379.76091770361023' /></g>
+<g class='nwlinkwrapper' id='edge.6224013.6225463'>
+<line class='nw_edge' id='line.6224013.6225463.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='435' x2='509'  y1='196' y2='383' />
+<line class='nw_edge' id='line.6224013.6225463.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='436.89476308908337' x2='510.89476308908337' y1='195.94806166528252' y2='382.9480616652825' /><line class='nw_edge' id='line.6224013.6225463.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='434.10523691091663' x2='508.10523691091663' y1='197.05193833471748' y2='384.0519383347175' /></g>
+<g class='nwlinkwrapper' id='edge.6224013.6226393'>
+<line class='nw_edge' id='line.6224013.6226393.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='10' x1='435' x2='584'  y1='196' y2='50' />
+<line class='nw_edge' id='line.6224013.6226393.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='434.45018048685506' x2='583.4501804868551' y1='195.4286088530233' y2='49.42860885302329' /><line class='nw_edge' id='line.6224013.6226393.2'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='436.54981951314494' x2='585.5498195131449' y1='197.5713911469767' y2='51.57139114697671' /></g>
+<g class='nwlinkwrapper' id='edge.6225463.6226131'>
+<line class='nw_edge' id='line.6225463.6226131.0' stroke='rgb(200,200,200)' stroke-opacity='0' stroke-width='16' x1='509' x2='656'  y1='383' y2='329' />
+<line class='nw_edge' id='line.6225463.6226131.1'  stroke='rgb(30,30,30)'  stroke-opacity='0.8' stroke-width='1.5' x1='507.9483214179417' x2='654.9483214179418' y1='379.2759860821747' y2='325.2759860821747' /><line class='nw_edge' id='line.6225463.6226131.2'  stroke='rgb(200,0,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='508.98277380598057' x2='655.9827738059806' y1='382.0919953607249' y2='328.0919953607249' /><line class='nw_edge' id='line.6225463.6226131.3'  stroke='rgb(0,160,200)'  stroke-opacity='0.8' stroke-width='1.5' x1='510.01722619401943' x2='657.0172261940194' y1='384.9080046392751' y2='330.9080046392751' /><line class='nw_edge' id='line.6225463.6226131.4'  stroke='rgb(170,200,0)'  stroke-opacity='0.8' stroke-width='1.5' x1='511.0516785820583' x2='658.0516785820582' y1='387.7240139178253' y2='333.7240139178253' /></g>
+</g>
+<g id='nodes'>
+<defs>
+    <filter id='filter_shadow'>
+        <feGaussianBlur stdDeviation='1' />
+    </filter>
+</defs>
+<defs>
+    <filter height='200%' id='filter_bg_text' width='200%' x='-50%' y='-50%'>
+        <feGaussianBlur stdDeviation='1.8' />
+    </filter>
+    <filter height='200%' id='filter_bg_textFlat' width='200%' x='-50%' y='-50%'>
+        <feGaussianBlur stdDeviation='0' />
+    </filter>
+</defs>
+<defs>
+    <linearGradient id='bubble_gradient1' x1='50%' x2='50%' y1='100%' y2='0%'>
+        <stop offset='0.2472' style='stop-color:#FAFAFA;' />
+        <stop offset='0.4517' style='stop-color:#A2A2A2;' />
+        <stop offset='0.6785' style='stop-color:#5E5E5E;' />
+        <stop offset='0.8975' style='stop-color:#3C3C3C;' />
+        <stop offset='1' style='stop-color:#383838;' />
+    </linearGradient>
+    <radialGradient cx='50%' cy='50%' id='bubble_gradient2' r='50%'>
+        <stop offset='0' style='stop-color:#FFFFFF;' />
+        <stop offset='0.3726' style='stop-color:#FDFDFD;' />
+        <stop offset='0.6026' style='stop-color:#EBEBEB;' />
+        <stop offset='0.7463' style='stop-color:#C4C4C4;' />
+        <stop offset='0.8581' style='stop-color:#888888;' />
+        <stop offset='0.9523' style='stop-color:#373737;' />
+        <stop offset='0.9926' style='stop-color:#090909;' />
+        <stop offset='1' style='stop-color:#000000;' />
+    </radialGradient>
+    <radialGradient cx='50%' cy='50%' id='bubble_gradientFbbb' r='50%'>
+        <stop offset='0' style='stop-color:#FFFFFF;' />
+        <stop offset='0.8400' style='stop-color:#FFFFFF;' />
+        <stop offset='0.8800' style='stop-color:#000000;' />
+        <stop offset='1' style='stop-color:#000000;' />
+    </radialGradient>
+</defs>
+<defs>
+    <linearGradient id='brilliance_gradient' x1='50%' x2='50%' y1='0%' y2='100%'>
+        <stop offset='0' style='stop-color:#FFFFFF;stop-opacity:1;' />
+        <stop offset='0.1' style='stop-color:#FFFFFF;stop-opacity:0.99;' />
+        <stop offset='1' style='stop-color:#FFFFFF;stop-opacity:0;' />
+    </linearGradient>
+</defs>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='B3GNT5' data-x_pos='304' data-y_pos='230' id='node.6217288'>
+<circle cx='304' cy='230' fill='#FFFFFF' r='20' />
+<circle cx='304' cy='230' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='304' cy='230' fill='rgb(255,0,0)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='322' y='212'>B3GNT5</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='322' y='212'>B3GNT5</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CDC45' data-x_pos='656' data-y_pos='329' id='node.6226131'>
+<circle cx='656' cy='329' fill='#FFFFFF' r='20' />
+<circle cx='656' cy='329' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='656' cy='329' fill='rgb(255,175,101)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='674' y='311'>CDC45</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='674' y='311'>CDC45</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CDCA7' data-x_pos='556' data-y_pos='554' id='node.6216562'>
+<circle cx='556' cy='554' fill='#FFFFFF' r='20' />
+<circle cx='556' cy='554' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='556' cy='554' fill='rgb(178,171,0)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='574' y='536'>CDCA7</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='574' y='536'>CDCA7</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CENPA' data-x_pos='524' data-y_pos='181' id='node.6218859'>
+<circle cx='524' cy='181' fill='#FFFFFF' r='20' />
+<circle cx='524' cy='181' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='524' cy='181' fill='rgb(187,255,101)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='542' y='163'>CENPA</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='542' y='163'>CENPA</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CENPN' data-x_pos='435' data-y_pos='196' id='node.6224013'>
+<circle cx='435' cy='196' fill='#FFFFFF' r='20' />
+<circle cx='435' cy='196' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='435' cy='196' fill='rgb(14,178,0)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='453' y='178'>CENPN</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='453' y='178'>CENPN</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CENPW' data-x_pos='415' data-y_pos='95' id='node.6221078'>
+<circle cx='415' cy='95' fill='#FFFFFF' r='20' />
+<circle cx='415' cy='95' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='415' cy='95' fill='rgb(101,255,163)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='433' y='77'>CENPW</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='433' y='77'>CENPW</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CHAC2' data-x_pos='358' data-y_pos='392' id='node.6215497'>
+<circle cx='358' cy='392' fill='#FFFFFF' r='20' />
+<circle cx='358' cy='392' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='358' cy='392' fill='rgb(0,178,157)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='376' y='374'>CHAC2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='376' y='374'>CHAC2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CHEK1' data-x_pos='509' data-y_pos='383' id='node.6225463'>
+<circle cx='509' cy='383' fill='#FFFFFF' r='20' />
+<circle cx='509' cy='383' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='509' cy='383' fill='rgb(101,199,255)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='527' y='365'>CHEK1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='527' y='365'>CHEK1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CHEK2' data-x_pos='519' data-y_pos='503' id='node.6223599'>
+<circle cx='519' cy='503' fill='#FFFFFF' r='20' />
+<circle cx='519' cy='503' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='519' cy='503' fill='rgb(0,28,178)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='537' y='485'>CHEK2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='537' y='485'>CHEK2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='DEPDC1' data-x_pos='584' data-y_pos='50' id='node.6226393'>
+<circle cx='584' cy='50' fill='#FFFFFF' r='20' />
+<circle cx='584' cy='50' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='584' cy='50' fill='rgb(150,101,255)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='602' y='32'>DEPDC1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='602' y='32'>DEPDC1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='DLGAP5' data-x_pos='679' data-y_pos='102' id='node.6212515'>
+<circle cx='679' cy='102' fill='#FFFFFF' r='20' />
+<circle cx='679' cy='102' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='679' cy='102' fill='rgb(239,117,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='697' y='84'>DLGAP5</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='697' y='84'>DLGAP5</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ECE2' data-x_pos='556' data-y_pos='608' id='node.6220054'>
+<circle cx='556' cy='608' fill='#FFFFFF' r='20' />
+<circle cx='556' cy='608' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='556' cy='608' fill='rgb(239,134,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='574' y='590'>ECE2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='574' y='590'>ECE2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='EZH2' data-x_pos='425' data-y_pos='671' id='node.6217559'>
+<circle cx='425' cy='671' fill='#FFFFFF' r='20' />
+<circle cx='425' cy='671' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='425' cy='671' fill='rgb(239,151,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='443' y='653'>EZH2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='443' y='653'>EZH2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='FANCA' data-x_pos='674' data-y_pos='596' id='node.6223733'>
+<circle cx='674' cy='596' fill='#FFFFFF' r='20' />
+<circle cx='674' cy='596' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='674' cy='596' fill='rgb(239,169,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='692' y='578'>FANCA</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='692' y='578'>FANCA</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='GINS1' data-x_pos='736' data-y_pos='432' id='node.6213546'>
+<circle cx='736' cy='432' fill='#FFFFFF' r='20' />
+<circle cx='736' cy='432' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='736' cy='432' fill='rgb(239,186,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='754' y='414'>GINS1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='754' y='414'>GINS1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='GLYATL2' data-x_pos='394' data-y_pos='284' id='node.6215085'>
+<circle cx='394' cy='284' fill='#FFFFFF' r='20' />
+<circle cx='394' cy='284' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='394' cy='284' fill='rgb(239,203,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='412' y='266'>GLYATL2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='412' y='266'>GLYATL2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='GPR19' data-x_pos='790' data-y_pos='572' id='node.6230687'>
+<circle cx='790' cy='572' fill='#FFFFFF' r='20' />
+<circle cx='790' cy='572' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='790' cy='572' fill='rgb(239,220,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='808' y='554'>GPR19</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='808' y='554'>GPR19</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='HORMAD1' data-x_pos='286' data-y_pos='536' id='node.6220641'>
+<circle cx='286' cy='536' fill='#FFFFFF' r='20' />
+<circle cx='286' cy='536' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='286' cy='536' fill='rgb(239,238,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='304' y='518'>HORMAD1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='304' y='518'>HORMAD1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='IL12RB2' data-x_pos='412' data-y_pos='338' id='node.6213519'>
+<circle cx='412' cy='338' fill='#FFFFFF' r='20' />
+<circle cx='412' cy='338' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='412' cy='338' fill='rgb(223,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='430' y='320'>IL12RB2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='430' y='320'>IL12RB2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='MSL3' data-x_pos='736' data-y_pos='284' id='node.6217018'>
+<circle cx='736' cy='284' fill='#FFFFFF' r='20' />
+<circle cx='736' cy='284' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='736' cy='284' fill='rgb(206,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='754' y='266'>MSL3</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='754' y='266'>MSL3</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ORC6' data-x_pos='759' data-y_pos='337' id='node.6211606'>
+<circle cx='759' cy='337' fill='#FFFFFF' r='20' />
+<circle cx='759' cy='337' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='759' cy='337' fill='rgb(189,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='777' y='319'>ORC6</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='777' y='319'>ORC6</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='PDK1' data-x_pos='286' data-y_pos='338' id='node.6223928'>
+<circle cx='286' cy='338' fill='#FFFFFF' r='20' />
+<circle cx='286' cy='338' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='286' cy='338' fill='rgb(172,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='304' y='320'>PDK1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='304' y='320'>PDK1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='PHGDH' data-x_pos='285' data-y_pos='592' id='node.6230209'>
+<circle cx='285' cy='592' fill='#FFFFFF' r='20' />
+<circle cx='285' cy='592' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='285' cy='592' fill='rgb(154,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='303' y='574'>PHGDH</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='303' y='574'>PHGDH</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='PLCH1' data-x_pos='304' data-y_pos='176' id='node.6219646'>
+<circle cx='304' cy='176' fill='#FFFFFF' r='20' />
+<circle cx='304' cy='176' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='304' cy='176' fill='rgb(137,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='322' y='158'>PLCH1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='322' y='158'>PLCH1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='PSAT1' data-x_pos='178' data-y_pos='649' id='node.6222679'>
+<circle cx='178' cy='649' fill='#FFFFFF' r='20' />
+<circle cx='178' cy='649' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='178' cy='649' fill='rgb(120,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='196' y='631'>PSAT1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='196' y='631'>PSAT1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='RAD51AP1' data-x_pos='574' data-y_pos='249' id='node.6211969'>
+<circle cx='574' cy='249' fill='#FFFFFF' r='20' />
+<circle cx='574' cy='249' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='574' cy='249' fill='rgb(117,239,131)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='592' y='231'>RAD51AP1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='592' y='231'>RAD51AP1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='RFC4' data-x_pos='621' data-y_pos='458' id='node.6223909'>
+<circle cx='621' cy='458' fill='#FFFFFF' r='20' />
+<circle cx='621' cy='458' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='621' cy='458' fill='rgb(117,239,148)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='639' y='440'>RFC4</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='639' y='440'>RFC4</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SKP2' data-x_pos='334' data-y_pos='443' id='node.6214522'>
+<circle cx='334' cy='443' fill='#FFFFFF' r='20' />
+<circle cx='334' cy='443' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='334' cy='443' fill='rgb(117,239,166)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='352' y='425'>SKP2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='352' y='425'>SKP2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SLC15A2' data-x_pos='268' data-y_pos='122' id='node.6226612'>
+<circle cx='268' cy='122' fill='#FFFFFF' r='20' />
+<circle cx='268' cy='122' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='268' cy='122' fill='rgb(117,239,183)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='286' y='104'>SLC15A2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='286' y='104'>SLC15A2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SMCO4' data-x_pos='700' data-y_pos='518' id='node.6215865'>
+<circle cx='700' cy='518' fill='#FFFFFF' r='20' />
+<circle cx='700' cy='518' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='700' cy='518' fill='rgb(117,239,200)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='718' y='500'>SMCO4</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='718' y='500'>SMCO4</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SUV39H2' data-x_pos='754' data-y_pos='230' id='node.6219744'>
+<circle cx='754' cy='230' fill='#FFFFFF' r='20' />
+<circle cx='754' cy='230' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='754' cy='230' fill='rgb(117,239,218)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='772' y='212'>SUV39H2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='772' y='212'>SUV39H2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TMEM123' data-x_pos='268' data-y_pos='284' id='node.6224608'>
+<circle cx='268' cy='284' fill='#FFFFFF' r='20' />
+<circle cx='268' cy='284' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='268' cy='284' fill='rgb(117,239,235)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='286' y='266'>TMEM123</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='286' y='266'>TMEM123</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TTK' data-x_pos='680' data-y_pos='173' id='node.6221369'>
+<circle cx='680' cy='173' fill='#FFFFFF' r='20' />
+<circle cx='680' cy='173' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='680' cy='173' fill='rgb(117,226,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='698' y='155'>TTK</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='698' y='155'>TTK</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TP53' data-x_pos='404' data-y_pos='540' id='node.6214292'>
+<circle cx='404' cy='540' fill='#FFFFFF' r='20' />
+<circle cx='404' cy='540' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='404' cy='540' fill='rgb(117,209,239)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='422' y='522'>TP53</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='422' y='522'>TP53</text>
+</g>
+</g>
+</svg>

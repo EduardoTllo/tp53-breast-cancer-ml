@@ -1,0 +1,202 @@
+<svg class='notselectable nwlinkhovertoggle' height='395' id='svg_network_image' width='975' style='vertical-align:top;' xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink'>
+<style type='text/css'><![CDATA[
+.nwbubblecoloredcircle { opacity: 0.4; }
+.nwbubbletransparentdcircle { opacity: 0.1; }
+.nwnodecontainer:hover { cursor: pointer; }
+.nwnodecontainer:hover .nwbubblecoloredcircle { opacity: 0.2; }
+.nwnodecontainerselected .nwbubblecoloredcircle { fill: rgb(255,0,0) !important; }
+.nwnodecontainerwhiteout .nwbubblecoloredcircle { fill: rgb(255,255,255) !important; }
+.nwarrowsign { pointer-events: none; }
+text { font-family: Arial; font-size: 12px; }
+.nwlinkhovertoggle .nwlinkwrapper:hover { cursor: pointer; }
+]]></style>
+<g id='edges'>
+</g>
+<g id='nodes'>
+<defs>
+    <filter id='filter_shadow'>
+        <feGaussianBlur stdDeviation='1' />
+    </filter>
+</defs>
+<defs>
+    <filter height='200%' id='filter_bg_text' width='200%' x='-50%' y='-50%'>
+        <feGaussianBlur stdDeviation='1.8' />
+    </filter>
+    <filter height='200%' id='filter_bg_textFlat' width='200%' x='-50%' y='-50%'>
+        <feGaussianBlur stdDeviation='0' />
+    </filter>
+</defs>
+<defs>
+    <linearGradient id='bubble_gradient1' x1='50%' x2='50%' y1='100%' y2='0%'>
+        <stop offset='0.2472' style='stop-color:#FAFAFA;' />
+        <stop offset='0.4517' style='stop-color:#A2A2A2;' />
+        <stop offset='0.6785' style='stop-color:#5E5E5E;' />
+        <stop offset='0.8975' style='stop-color:#3C3C3C;' />
+        <stop offset='1' style='stop-color:#383838;' />
+    </linearGradient>
+    <radialGradient cx='50%' cy='50%' id='bubble_gradient2' r='50%'>
+        <stop offset='0' style='stop-color:#FFFFFF;' />
+        <stop offset='0.3726' style='stop-color:#FDFDFD;' />
+        <stop offset='0.6026' style='stop-color:#EBEBEB;' />
+        <stop offset='0.7463' style='stop-color:#C4C4C4;' />
+        <stop offset='0.8581' style='stop-color:#888888;' />
+        <stop offset='0.9523' style='stop-color:#373737;' />
+        <stop offset='0.9926' style='stop-color:#090909;' />
+        <stop offset='1' style='stop-color:#000000;' />
+    </radialGradient>
+    <radialGradient cx='50%' cy='50%' id='bubble_gradientFbbb' r='50%'>
+        <stop offset='0' style='stop-color:#FFFFFF;' />
+        <stop offset='0.8400' style='stop-color:#FFFFFF;' />
+        <stop offset='0.8800' style='stop-color:#000000;' />
+        <stop offset='1' style='stop-color:#000000;' />
+    </radialGradient>
+</defs>
+<defs>
+    <linearGradient id='brilliance_gradient' x1='50%' x2='50%' y1='0%' y2='100%'>
+        <stop offset='0' style='stop-color:#FFFFFF;stop-opacity:1;' />
+        <stop offset='0.1' style='stop-color:#FFFFFF;stop-opacity:0.99;' />
+        <stop offset='1' style='stop-color:#FFFFFF;stop-opacity:0;' />
+    </linearGradient>
+</defs>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ADGRG6' data-x_pos='589' data-y_pos='308' id='node.6220929'>
+<circle cx='589' cy='308' fill='#FFFFFF' r='20' />
+<circle cx='589' cy='308' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='589' cy='308' fill='rgb(255,0,0)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='607' y='290'>ADGRG6</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='607' y='290'>ADGRG6</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='AIF1L' data-x_pos='373' data-y_pos='140' id='node.6221878'>
+<circle cx='373' cy='140' fill='#FFFFFF' r='20' />
+<circle cx='373' cy='140' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='373' cy='140' fill='rgb(255,175,101)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='391' y='122'>AIF1L</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='391' y='122'>AIF1L</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CBX2' data-x_pos='439' data-y_pos='266' id='node.6216721'>
+<circle cx='439' cy='266' fill='#FFFFFF' r='20' />
+<circle cx='439' cy='266' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='439' cy='266' fill='rgb(178,171,0)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='457' y='248'>CBX2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='457' y='248'>CBX2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CDCA7' data-x_pos='547' data-y_pos='266' id='node.6216562'>
+<circle cx='547' cy='266' fill='#FFFFFF' r='20' />
+<circle cx='547' cy='266' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='547' cy='266' fill='rgb(187,255,101)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='565' y='248'>CDCA7</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='565' y='248'>CDCA7</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='CDH3' data-x_pos='433' data-y_pos='182' id='node.6213791'>
+<circle cx='433' cy='182' fill='#FFFFFF' r='20' />
+<circle cx='433' cy='182' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='433' cy='182' fill='rgb(14,178,0)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='451' y='164'>CDH3</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='451' y='164'>CDH3</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='GSDMC' data-x_pos='541' data-y_pos='182' id='node.6214640'>
+<circle cx='541' cy='182' fill='#FFFFFF' r='20' />
+<circle cx='541' cy='182' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='541' cy='182' fill='rgb(101,255,163)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='559' y='164'>GSDMC</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='559' y='164'>GSDMC</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='HENMT1' data-x_pos='481' data-y_pos='308' id='node.6221421'>
+<circle cx='481' cy='308' fill='#FFFFFF' r='20' />
+<circle cx='481' cy='308' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='481' cy='308' fill='rgb(0,178,157)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='499' y='290'>HENMT1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='499' y='290'>HENMT1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='LAMP3' data-x_pos='505' data-y_pos='224' id='node.6214048'>
+<circle cx='505' cy='224' fill='#FFFFFF' r='20' />
+<circle cx='505' cy='224' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='505' cy='224' fill='rgb(101,199,255)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='523' y='206'>LAMP3</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='523' y='206'>LAMP3</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='MEX3A' data-x_pos='589' data-y_pos='50' id='node.6227393'>
+<circle cx='589' cy='50' fill='#FFFFFF' r='20' />
+<circle cx='589' cy='50' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='589' cy='50' fill='rgb(0,28,178)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='607' y='32'>MEX3A</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='607' y='32'>MEX3A</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='PADI2' data-x_pos='373' data-y_pos='98' id='node.6222504'>
+<circle cx='373' cy='98' fill='#FFFFFF' r='20' />
+<circle cx='373' cy='98' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='373' cy='98' fill='rgb(150,101,255)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='391' y='80'>PADI2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='391' y='80'>PADI2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='PDE7A' data-x_pos='481' data-y_pos='56' id='node.6225061'>
+<circle cx='481' cy='56' fill='#FFFFFF' r='20' />
+<circle cx='481' cy='56' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='481' cy='56' fill='rgb(239,117,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='499' y='38'>PDE7A</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='499' y='38'>PDE7A</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='PLCH1' data-x_pos='481' data-y_pos='98' id='node.6219646'>
+<circle cx='481' cy='98' fill='#FFFFFF' r='20' />
+<circle cx='481' cy='98' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='481' cy='98' fill='rgb(239,146,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='499' y='80'>PLCH1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='499' y='80'>PLCH1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='PTK7' data-x_pos='337' data-y_pos='56' id='node.6226736'>
+<circle cx='337' cy='56' fill='#FFFFFF' r='20' />
+<circle cx='337' cy='56' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='337' cy='56' fill='rgb(239,176,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='355' y='38'>PTK7</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='355' y='38'>PTK7</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='RASAL1' data-x_pos='631' data-y_pos='350' id='node.6228033'>
+<circle cx='631' cy='350' fill='#FFFFFF' r='20' />
+<circle cx='631' cy='350' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='631' cy='350' fill='rgb(239,205,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='649' y='332'>RASAL1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='649' y='332'>RASAL1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SMC1B' data-x_pos='589' data-y_pos='92' id='node.6220051'>
+<circle cx='589' cy='92' fill='#FFFFFF' r='20' />
+<circle cx='589' cy='92' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='589' cy='92' fill='rgb(239,234,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='607' y='74'>SMC1B</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='607' y='74'>SMC1B</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='SOX11' data-x_pos='397' data-y_pos='224' id='node.6217746'>
+<circle cx='397' cy='224' fill='#FFFFFF' r='20' />
+<circle cx='397' cy='224' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='397' cy='224' fill='rgb(215,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='415' y='206'>SOX11</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='415' y='206'>SOX11</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TTLL4' data-x_pos='613' data-y_pos='224' id='node.6223872'>
+<circle cx='613' cy='224' fill='#FFFFFF' r='20' />
+<circle cx='613' cy='224' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='613' cy='224' fill='rgb(185,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='631' y='206'>TTLL4</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='631' y='206'>TTLL4</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='ULBP2' data-x_pos='589' data-y_pos='134' id='node.6220873'>
+<circle cx='589' cy='134' fill='#FFFFFF' r='20' />
+<circle cx='589' cy='134' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='589' cy='134' fill='rgb(156,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='607' y='116'>ULBP2</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='607' y='116'>ULBP2</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='VGLL1' data-x_pos='373' data-y_pos='308' id='node.6221556'>
+<circle cx='373' cy='308' fill='#FFFFFF' r='20' />
+<circle cx='373' cy='308' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='373' cy='308' fill='rgb(127,239,117)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='391' y='290'>VGLL1</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='391' y='290'>VGLL1</text>
+</g>
+<g class='nwnodecontainer' data-action_option='remove' data-exp_height='250' data-exp_width='324' data-radius='20' data-safe_div_label='TP53' data-x_pos='481' data-y_pos='140' id='node.6214292'>
+<circle cx='481' cy='140' fill='#FFFFFF' r='20' />
+<circle cx='481' cy='140' fill='url(#bubble_gradientFbbb)' opacity='0.45' r='20' />
+<circle class='nwbubblecoloredcircle'  cx='481' cy='140' fill='rgb(117,239,136)' r='20' />
+<text fill='rgb(247,246,242)' filter='url(#filter_bg_textFlat)' opacity='1.0' stroke='rgb(247,246,242)' stroke-width='3' stroke-linecap='butt' text-anchor='start' x='499' y='122'>TP53</text>
+<text fill='rgb(0,0,0)' opacity='1.0' text-anchor='start' x='499' y='122'>TP53</text>
+</g>
+</g>
+</svg>

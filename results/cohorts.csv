@@ -1,0 +1,18 @@
+characteristic,CPTAC GDC 2025,SMC 2018
+Samples with expression,133,168
+Samples with mutation data,126,186
+Patients with both,105,167
+TP53 mutated,41,81
+TP53 wild type,64,86
+TP53 records in the file,51,89
+TP53 records in these patients,43,81
+Mutated with a truncating variant,22,30
+Mutated with only missense variants,17,49
+Protein-coding genes,19189,17305
+Genes after the filters,17817,16036
+Missing expression values,0,0
+Training patients,84,133
+"Training, mutated",33,65
+Test patients,21,34
+"Test, mutated",8,16
+Genes with unequal variances (FDR < 0.05),234,191

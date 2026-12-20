@@ -1,0 +1,16 @@
+model,parameters,roc_auc
+RBF SVM,"C=1, gamma=scale",0.8956043956043958
+XGBoost,"n_estimators=100, max_depth=2, learning_rate=0.05, subsample=1.0, colsample_bytree=0.8",0.7802197802197801
+Random forest,"max_depth=6, min_samples_leaf=3",0.7417582417582418
+XGBoost,"n_estimators=100, max_depth=3, learning_rate=0.03, subsample=0.8, colsample_bytree=1.0",0.8698224852071006
+XGBoost,"n_estimators=100, max_depth=4, learning_rate=0.03, subsample=0.8, colsample_bytree=1.0",0.9467455621301775
+XGBoost,"n_estimators=200, max_depth=4, learning_rate=0.03, subsample=0.8, colsample_bytree=1.0",0.8736263736263736
+XGBoost,"n_estimators=100, max_depth=4, learning_rate=0.03, subsample=0.8, colsample_bytree=1.0",0.7912087912087912
+XGBoost,"n_estimators=100, max_depth=2, learning_rate=0.05, subsample=0.8, colsample_bytree=0.8",0.7802197802197801
+RBF SVM,"C=10, gamma=0.001",0.8520710059171598
+Random forest,"max_depth=None, min_samples_leaf=1",0.8461538461538461
+XGBoost,"n_estimators=100, max_depth=4, learning_rate=0.1, subsample=0.8, colsample_bytree=1.0",0.8516483516483516
+RBF SVM,"C=10, gamma=0.001",0.7692307692307693
+XGBoost,"n_estimators=300, max_depth=3, learning_rate=0.03, subsample=0.8, colsample_bytree=0.8",0.8846153846153846
+RBF SVM,"C=1, gamma=scale",0.834319526627219
+XGBoost,"n_estimators=100, max_depth=3, learning_rate=0.03, subsample=1.0, colsample_bytree=1.0",0.7218934911242604
