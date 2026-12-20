@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tp53_ml"
+version = "1.0.0"
+description = "Machine learning prediction of TP53 mutation status from breast cancer gene expression"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas==2.3.2",
+    "numpy==2.2.6",
+    "scipy==1.18.1",
+    "scikit-learn==1.7.1",
+    "xgboost==3.0.4",
+    "pyarrow==21.0.0",
+    "matplotlib==3.10.5",
+    "seaborn==0.13.2",
+    "requests==2.32.5",
+    "jupyter==1.1.1",
+]
+
+[tool.setuptools]
+packages = ["tp53_ml"]

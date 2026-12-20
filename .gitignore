@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.egg-info/
+.DS_Store
+
+# Notebook 01 downloads and rebuilds the data
+data/*
+!data/gene_id_mapping.csv
