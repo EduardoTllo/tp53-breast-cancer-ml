@@ -82,7 +82,3 @@ these models are for research and not for clinical use.
   Communications 2018, [doi:10.1038/s41467-018-04129-4](https://doi.org/10.1038/s41467-018-04129-4)
 - `data/gene_id_mapping.csv`: the 19,645 protein-coding genes of the cBioPortal gene list
   ([api/genes](https://www.cbioportal.org/api/genes)), with their Entrez identifier and symbol
-
-## Contact
-
-Corresponding author: Raji Sundararajan, rsundara@purdue.edu
