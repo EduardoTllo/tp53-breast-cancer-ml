@@ -28,14 +28,14 @@ results/       tables written by the notebooks
 figures/       figures of the manuscript
 ```
 
-| Notebook | What it does | In the manuscript | Time |
-| --- | --- | --- | --- |
-| `01_data_preparation` | Downloads the cohorts, and builds the expression matrix and the TP53 labels | Tables 1 and 2 | 1 min |
-| `02_model_selection` | Repeated and nested cross-validation, and evaluation in the test patients | Tables 3, 4 and 7 | 15 min |
-| `03_number_of_genes` | Cross-validation with 25 to 1000 genes, and stability of the selected genes | Tables 6 and 9, Supplementary Table S1 | 2 h 40 min |
-| `04_subtype_comparison` | Comparison with the breast cancer subtype in SMC 2018 | Table 5 | 1 min |
-| `05_protein_networks` | STRING networks and enriched terms | Table 8 | 4 min |
-| `06_figures` | Draws the figures | Figures 2 to 9 | 1 min |
+| Notebook | What it does | In the manuscript |
+| --- | --- | --- | 
+| `01_data_preparation` | Downloads the cohorts, and builds the expression matrix and the TP53 labels | Tables 1 and 2 |
+| `02_model_selection` | Repeated and nested cross-validation, and evaluation in the test patients | Tables 3, 4 and 7 |
+| `03_number_of_genes` | Cross-validation with 25 to 1000 genes, and stability of the selected genes | Tables 6 and 9, Supplementary Table S1 |
+| `04_subtype_comparison` | Comparison with the breast cancer subtype in SMC 2018 | Table 5 |
+| `05_protein_networks` | STRING networks and enriched terms | Table 8 |
+| `06_figures` | Draws the figures | Figures 2 to 9 |
 
 Figure 1 is a diagram, so it is included only as an image. Figure 10 is a map of KEGG with the genes of Table 8
 marked by hand. It is not included because the map belongs to KEGG.
@@ -58,8 +58,7 @@ After that, run the notebooks from 01 to 06. To run all of them from the termina
 jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeout=-1 notebooks/*.ipynb
 ```
 
-The notebooks are saved with their outputs, so the results can be read without running them. The times are from a
-laptop with 10 cores. Notebooks 01 and 05 need an internet connection.
+The notebooks are saved with their outputs, so the results can be read without running them. Notebooks 01 and 05 need an internet connection.
 
 ## Reproducibility
 
