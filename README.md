@@ -23,7 +23,7 @@ tp53_ml/       code shared by the notebooks
   data.py        folders, random seed, and training and test patients
   models.py      gene selection, the 146 configurations, and the cross-validation
   plots.py       style and export of the figures
-data/          gene symbols; notebook 01 downloads the 2 cohorts here (not included)
+data/          gene symbols; notebook 01 downloads the 2 cohorts here
 results/       tables written by the notebooks
 figures/       figures of the manuscript
 ```
