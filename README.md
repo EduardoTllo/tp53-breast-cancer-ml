@@ -1,7 +1,7 @@
 # Prediction of TP53 mutation status from breast cancer gene expression
 
 This repository has the code of the manuscript "Machine Learning Prediction of TP53 Mutation Status from Breast
-Cancer Gene Expression Datasets" (Eduardo Tello and Raji Sundararajan). The code predicts if a breast tumor has a
+Cancer Gene Expression Datasets". The code predicts if a breast tumor has a
 TP53 mutation from its RNA-seq expression, in 2 public cohorts of cBioPortal. Each cohort is analyzed separately.
 
 | | CPTAC GDC 2025 | SMC 2018 |
